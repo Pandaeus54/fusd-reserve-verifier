@@ -20,8 +20,8 @@ td.unknown { color: #888; }
 <h1>fUSD Reserve Verifier - dashboard vs chain report</h1>
 <p class="muted">Community verification tool. Not affiliated with Freedom Dollar or Zano.
 Dashboard source: freedomdollar.com. Chain sources: Zano daemon RPC (supply) and the
-public tracking wallet (reserves). Report generated 2026-12-05T09:31:01Z from 2 verification(s).</p>
-<h2>Latest verification (2026-12-05T09:30:56Z)</h2>
+public tracking wallet (reserves). Report generated 2026-12-05T09:45:08Z from 3 verification(s).</p>
+<h2>Latest verification (2026-12-05T09:32:49Z)</h2>
 <p><span class="big">0.6551x</span> coverage ratio (chain, lower bound) - CRITICAL - reserves below circulating fUSD</p>
 <p>Dashboard displays 0.6800x and recomputes to 0.6791x. Break-even ZANO price (chain):
 $3.61. Reserves (chain, lower bound): $3,733,937.62 (1,577,497.94 ZANO x $2.37). Circulating fUSD (chain,
@@ -41,12 +41,12 @@ upper bound): 5,699,995.6714. Minted (chain) came from daemon.</p>
 <h2>Price cross-check</h2>
 <ul><li>coingecko: $2.37 (+0.13% vs dashboard)</li><li>freedomswap: ZANO $2.37, fUSD buy/sell vs USD 1.002 / 0.998</li></ul>
 <h2>Chain coverage trend (lower bound)</h2>
-<svg width="760" height="220" viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg"><line x1="40" y1="30.2" x2="750" y2="30.2" stroke="#888" stroke-dasharray="4 3"/><text x="42" y="26.2" font-size="10" fill="#888">coverage 1.00x</text><polyline points="40.0,169.5 652.0,169.8" fill="none" stroke="#1a5fb4" stroke-width="2"/><circle cx="40.0" cy="169.5" r="3" fill="#1a5fb4"/><circle cx="652.0" cy="169.8" r="3" fill="#1a5fb4"/><text x="40.0" y="161.5" font-size="10" fill="#555">0.66</text><text x="652.0" y="161.8" font-size="10" fill="#555">0.66</text><text x="40" y="216" font-size="10" fill="#555">2026-12-05</text><text x="750" y="216" font-size="10" fill="#555" text-anchor="end">2026-12-05</text></svg>
+<svg width="760" height="220" viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg"><line x1="40" y1="30.2" x2="750" y2="30.2" stroke="#888" stroke-dasharray="4 3"/><text x="42" y="26.2" font-size="10" fill="#888">coverage 1.00x</text><polyline points="40.0,169.5 346.0,169.8 652.0,169.8" fill="none" stroke="#1a5fb4" stroke-width="2"/><circle cx="40.0" cy="169.5" r="3" fill="#1a5fb4"/><circle cx="346.0" cy="169.8" r="3" fill="#1a5fb4"/><circle cx="652.0" cy="169.8" r="3" fill="#1a5fb4"/><text x="40.0" y="161.5" font-size="10" fill="#555">0.66</text><text x="346.0" y="161.8" font-size="10" fill="#555">0.66</text><text x="652.0" y="161.8" font-size="10" fill="#555">0.66</text><text x="40" y="216" font-size="10" fill="#555">2026-12-05</text><text x="750" y="216" font-size="10" fill="#555" text-anchor="end">2026-12-05</text></svg>
 <h2>History</h2>
 <table>
 <tr><th>Verified (UTC)</th><th>Coverage chain</th><th>Coverage dashboard</th>
 <th>Coverage status</th><th>Reserve ZANO chain</th><th>Circulating chain</th></tr>
-<tr><td>2026-12-05T09:30:56Z</td><td>0.6551x</td><td>0.6791x</td><td>SELISIH</td><td>1,577,497.94</td><td>5,699,995.6714</td></tr><tr><td>2026-12-05T09:27:52Z</td><td>0.6556x</td><td>0.6797x</td><td>SELISIH</td><td>1,577,497.94</td><td>5,699,995.6714</td></tr>
+<tr><td>2026-12-05T09:32:49Z</td><td>0.6551x</td><td>0.6791x</td><td>SELISIH</td><td>1,577,497.94</td><td>5,699,995.6714</td></tr><tr><td>2026-12-05T09:30:56Z</td><td>0.6551x</td><td>0.6791x</td><td>SELISIH</td><td>1,577,497.94</td><td>5,699,995.6714</td></tr><tr><td>2026-12-05T09:27:52Z</td><td>0.6556x</td><td>0.6797x</td><td>SELISIH</td><td>1,577,497.94</td><td>5,699,995.6714</td></tr>
 </table>
 <h2>Timeline (official events)</h2>
 <ul><li><strong>2026-09-25</strong> - Gateway Addresses flaw found; illegal minting discovered</li><li><strong>2026-09-27</strong> - Emergency release v2.2.3.600 (HF7); chain resumed from block 3,833,000</li><li><strong>2026-10-01</strong> - Official fUSD incident write-up published</li><li><strong>2026-11-12</strong> - Zano Path Forward: Gateway re-implementation planned for Q1 2027</li><li><strong>2026-12-01</strong> - Zano Quest launched</li><li><strong>2026-12-05</strong> - Tracking wallet spike: reserve ZANO and fUSD verified on chain (lower bound)</li></ul>

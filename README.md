@@ -18,8 +18,8 @@ financial advice.
 
 ## Live status (verified)
 
-Last verified check by this tool, 5 Dec 2026 09:27:52 UTC (dashboard
-stamp "Last updated: 12/05/2026, 9:26:57 AM"):
+Last verified check by this tool, 5 Dec 2026 09:32:49 UTC (dashboard
+stamp "Last updated: 12/05/2026, 9:29:51 AM"):
 
 | Figure | Dashboard | Chain | Bound | Status |
 | --- | --- | --- | --- | --- |
@@ -27,13 +27,13 @@ stamp "Last updated: 12/05/2026, 9:26:57 AM"):
 | fUSD held | 6,475,795 | 6,300,004.3286 | lower bound | COCOK |
 | Circulating fUSD | 5,524,205 | 5,699,995.6714 | upper bound | COCOK |
 | Reserve ZANO | 1,584,729.98 | 1,577,497.94 | lower bound | COCOK |
-| Coverage ratio | 0.6797x | 0.6556x | lower bound | SELISIH |
+| Coverage ratio | 0.6791x | 0.6551x | lower bound | SELISIH |
 
 The chain coverage is a lower bound and the chain circulating figure is
 an upper bound, so a coverage gap in this direction is expected: the
 dashboard held figure includes the Freedom Swap balance, which the
 tracking wallet does not see. Recomputed with the dashboard held figure
-instead, chain coverage would be 0.6765x, only 0.003 below the dashboard.
+instead, chain coverage would be 0.6759x, only 0.003 below the dashboard.
 Both sides agree the reserve is below circulating (CRITICAL, under 1.00x).
 
 See [VERIFIKASI.md](VERIFIKASI.md) for the full verification record,

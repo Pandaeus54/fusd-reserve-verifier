@@ -245,8 +245,9 @@ cross-check dilaporkan, bukan ditebak.
   diperlukan.
 - Parser dashboard gagal dengan pesan jelas bila layout freedomdollar.com
   berubah, bukan angka basi.
-- Riwayat saat ini 2 verifikasi (run build 09:27:52Z + recheck independen
-  koordinator 09:30:56Z, lihat bagian 6). Tren baru bermakna setelah cron
+- Riwayat saat ini 3 verifikasi (run build 09:27:52Z + recheck independen
+  koordinator 09:30:56Z + recheck independen divisi konten creator
+  09:32:49Z, lihat bagian 6 dan 7). Tren baru bermakna setelah cron
   berjalan beberapa hari.
 - Restore dari seed TIDAK diuji ulang end-to-end di build ini; bukti
   restore adalah spike 5 Des 2026 (lihat bagian 2).
@@ -267,3 +268,20 @@ $1.962.903,06). CoinGecko $2,37 (+0,13%); Freedom Swap $2,37,
 `data/history.jsonl`; report di-regenerate dari 2 record dan angkanya
 cocok dengan output CLI. Tidak ada seed/password di record baru ini
 (tercakup grep bagian 4).
+
+## 7. Recheck independen divisi konten creator (5 Des 2026, 09:32:49 UTC)
+
+Divisi konten creator menjalankan ulang `verify` dari repo dengan flag
+yang sama, dan test suite (34/34 lolos). Record ketiga tersimpan: angka
+chain sama persis dengan dua record sebelumnya (reserve ZANO
+1.577.497,94; held fUSD 6.300.004,3286 dari 16 output unspent;
+circulating chain 5.699.995,6714), coverage chain 0,6551x vs dashboard
+0,6791x, status SELISIH, CRITICAL di kedua sisi. Shortfall chain
+$1.966.058,05. Pemeriksaan kebocoran mereka: em dash asli 0
+(satu-satunya hit grep adalah escape `\u2014` di dalam assertion test,
+bukan karakter em dash). Temuan mereka dari recheck ini: data/report.html
+masih digenerate dari 2 record dan tabel live status README masih memakai
+angka record 1, sementara history sudah 3 record. Perbaikan sinkronisasi
+(report di-regenerate dari 3 record, tabel README dan bagian 5 disamakan
+dengan record terbaru) dilakukan setelah recheck ini, sebagai commit
+lanjutan di atas commit v0.1.0.
