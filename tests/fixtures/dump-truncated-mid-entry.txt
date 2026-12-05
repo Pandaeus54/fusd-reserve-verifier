@@ -1,0 +1,37 @@
+{ "transfers": [
+{
+ "i": 0,
+ "entry": {
+  "amount": 25000000000,
+  "m_amount": 25000000000,
+  "m_flags": 0,
+  "m_global_output_index": 1000,
+  "m_internal_output_index": 0,
+  "m_key_image": "0000000000000000000000000000000000000000000000000000000000000000",
+  "m_payment_id": 0,
+  "m_spent_height": 0,
+  "tx_id": "0000000000000000000000000000000000000000000000000000000000003039",
+  "zc_out_info": {
+   "asset_id": "86143388bd056a8f0bab669f78f14873fac8e2dd8d57898cdb725a2d5e2e4f8f"
+  }
+ }
+},
+{
+ "i": 1,
+ "entry": {
+  "amount": 38000043286,
+  "m_amount": 38000043286,
+  "m_flags": 0,
+  "m_global_output_index": 1001,
+  "m_internal_output_index": 0,
+  "m_key_image": "0000000000000000000000000000000000000000000000000000000000000000",
+  "m_payment_id": 0,
+  "m_spent_height": 0,
+  "tx_id": "000000000000000000000000000000000000000000000000000000000000303a",
+  "zc_out_info": {
+   "asset_id": "86143388bd056a8f0bab669f78f14873fac8e2dd8d57898cdb725a2d5e2e4f8f"
+  }
+ }
+},
+{ "i": 2,
+"entry": {"m_amount": 100000000, "m_key_image": "ab
